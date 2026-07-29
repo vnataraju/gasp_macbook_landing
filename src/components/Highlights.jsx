@@ -18,9 +18,7 @@ const Highlights = () => {
             ease: 'power1.inOut'
         });
     })
-
-
-
+    
     return (
         <section id="highlights">
             <h2>There’s never been a better time to upgrade.</h2>
